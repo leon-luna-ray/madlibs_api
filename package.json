@@ -1,0 +1,42 @@
+{
+  "name": "weekly-blank",
+  "version": "0.1.0",
+  "description": "A fill-in-the-blank story game with a new story every week",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=26 <27"
+  },
+  "scripts": {
+    "dev": "vite",
+    "worker": "wrangler dev",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit && tsc -p worker",
+    "test": "vitest run",
+    "db:local": "wrangler d1 migrations apply weekly-blank --local",
+    "starters": "node scripts/build-starters.ts",
+    "photos": "node scripts/starter-photos.ts",
+    "sample": "node scripts/sample.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.2",
+    "@fontsource/anton": "^6.0.1",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.5",
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,33 @@
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[80rem] px-5 md:px-12;
+  }
+
+  .headline {
+    @apply font-headline uppercase leading-[1.14] text-balance break-words;
+  }
+
+  .btn {
+    @apply inline-flex min-h-14 items-center justify-center bg-ink px-7 font-bold text-white no-underline transition-colors hover:bg-red;
+  }
+
+  .btn-red {
+    @apply bg-red hover:bg-ink;
+  }
+
+  .link-btn {
+    @apply inline-flex min-h-11 items-center font-bold underline underline-offset-4 decoration-1 hover:decoration-[3px];
+  }
+
+  .blank {
+    @apply inline-block h-[0.84em] w-[3em] max-w-full bg-ink align-[-0.04em];
+  }
+
+  .word {
+    @apply font-semibold text-red underline decoration-2 underline-offset-4;
+  }
+
+  .press-photo {
+    @apply block aspect-square w-full object-cover grayscale contrast-105;
+  }
+}

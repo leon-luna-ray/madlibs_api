@@ -1,0 +1,29 @@
+@layer base {
+  html {
+    color-scheme: light;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-paper text-ink font-body text-lg antialiased;
+  }
+
+  a {
+    @apply underline underline-offset-4 decoration-1 hover:decoration-[3px];
+  }
+
+  :focus-visible {
+    @apply outline-[3px] outline-offset-4 outline-red;
+  }
+
+  button:not(:disabled) {
+    @apply cursor-pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

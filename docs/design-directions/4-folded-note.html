@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>4. Folded Note | Wordgoof design directions</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Sniglet:wght@400;800&family=Nunito+Sans:wght@500;700;800&display=swap">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+#app{flex:1;display:flex;flex-direction:column}h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}button,input{font:inherit;color:inherit;border-radius:0}button{cursor:pointer;background:none;border:0;min-height:44px}
+h1:focus{outline:none}#err:empty,#msg:empty{visibility:hidden}#err,#msg{min-height:1.5em}mark{color:inherit;background:none;overflow-wrap:anywhere}
+.proto{display:flex;flex-wrap:wrap;gap:4px 18px;padding:10px 20px;background:#fff;color:#222;font:14px/1.5 system-ui,sans-serif;position:relative;z-index:50}.proto a{color:#222;padding:4px 0}.proto a[aria-current]{font-weight:700;text-decoration:none}.proto a:last-child{margin-left:auto}
+.proto a:focus-visible{outline:3px solid #0b57d0}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+body{background:#3c6b2f;color:#1d2433;font:500 18px/1.5 "Nunito Sans",sans-serif}
+.brand,h1,h2,label{font-family:Sniglet,sans-serif;font-weight:800;line-height:1.12}
+.note,.panel,.pan{background:#fff}.b1,.b2{font-weight:800;padding:11px 22px;border-radius:6px;border:2px solid #1f3f9e}.b1{background:#1f3f9e;color:#fff}.b2{background:#fff;color:#1f3f9e}.b1:hover{background:#152c70}.b2:hover{background:#e3e9fa}button:focus-visible,#w:focus-visible{outline:4px solid #c4210f;outline-offset:3px}
+.nav,.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hm{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;width:min(1120px,100%);margin:auto;padding:36px 20px 50px}.note{padding:0 clamp(20px,5vw,50px) 44px;box-shadow:0 10px 0 #2a4e20}.flap{height:120px;margin:0 calc(-1*clamp(20px,5vw,50px)) 28px;background:#dbe2ee;clip-path:polygon(0 0,100% 0,50% 100%);text-align:center;padding-top:18px}.brand{font-size:1.7rem}.note h1{font-size:clamp(2rem,5vw,3.3rem)}.wk{font-size:1.15rem;margin:18px 0 24px}
+.hm h2{color:#fff;font-size:1.7rem;margin-bottom:14px}.hm ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.hm li button{width:100%;min-height:122px;background:linear-gradient(to bottom right,#fff 64.6%,#b9c4d8 65%,#e3e9f3 65.6%);padding:14px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;font-weight:800;font-size:1.1rem;line-height:1.2}.hm li small{align-self:end;font-size:.95rem;font-weight:700}.hm li button:hover{transform:rotate(-1.5deg)}.hm li button:focus-visible{outline-color:#fff}
+.pl{padding:32px 16px 40px;flex:1;display:grid;align-items:center}.strip{width:min(660px,100%);margin:auto;perspective:1100px}.folds{display:flex;flex-direction:column;align-items:center}.folds i{height:14px;width:var(--w);background:linear-gradient(#f6f8fb,#cfd7e4);border-bottom:2px solid #8f9bb0}.new{animation:drop .25s}@keyframes drop{from{height:60px}}
+.panel{padding:26px clamp(20px,5vw,46px) 30px;transform-origin:50% 0;border-left:0;background:linear-gradient(90deg,#0000 12px,#e2857c 12px 14px,#0000 14px) #fff}.panel label{display:block;font-size:clamp(2rem,6vw,3.2rem);margin:2px 0 6px}.ex{display:block;font-weight:700}
+#w{width:100%;border:0;border-bottom:4px solid #1f3f9e;background:#fff;color:#1f3f9e;font:400 clamp(2.4rem,8vw,4rem)/1.2 "Gochi Hand",cursive;padding:6px 8px 0;margin:18px 0 6px}#err{color:#a8180a;font-weight:800}
+.fold{transform:rotateX(-88deg);transition:transform .4s ease-in}.rest{background:repeating-linear-gradient(#e6ebf3 0 9px,#a3aec1 9px 11px)}
+.rs{padding:36px 16px 40px;width:min(800px,100%);margin:auto}article{perspective:1300px;margin-bottom:26px}.pan{padding:clamp(18px,3.4vw,32px) clamp(20px,6vw,60px);transform-origin:50% 0;animation:open .5s calc(var(--p)*.42s) ease-out both;border-bottom:2px solid #b4bfd2}.pan:nth-child(even){background:linear-gradient(#e9eef6,#fff 40%)}.pan:nth-child(odd){background:linear-gradient(#fff 60%,#e9eef6)}@keyframes open{from{transform:rotateX(-92deg);opacity:0}}
+.rs h1{font-size:clamp(1.9rem,5.4vw,3.1rem)}.pan p{font-size:clamp(1.15rem,2.3vw,1.4rem);line-height:1.75}.rs mark{font:400 1.5em/1 "Gochi Hand",cursive;color:#1f3f9e;border-bottom:3px solid #1f3f9e;padding:0 .12em}#msg{color:#fff;font-weight:700;margin-top:10px}.rs button:focus-visible{outline-color:#fff}
+@media(min-width:900px){.hm{grid-template-columns:1.15fr 1fr;align-items:center}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="proto" aria-label="Prototype screens"><span>4. Folded Note</span><a href="#home" data-go="home" data-s="home">Home</a><a href="#play" data-go="play" data-s="play">Play</a><a href="#result" data-go="result" data-s="result">Result</a><a href="index.html">All directions</a></nav>
+<script>
+const BLANKS=[
+{id:1,type:'Name',help:'Someone you know, or someone you made up.',ex:'Priya'},
+{id:2,type:'Number',help:'As big or as small as you like.',ex:'47'},
+{id:3,type:'Adjective',help:'A word that describes something.',ex:'crunchy'},
+{id:4,type:'Verb ending in -ing',help:'An action that is happening now.',ex:'wobbling'},
+{id:5,type:'Body part',help:'Any part, inside or out.',ex:'elbow'},
+{id:6,type:'Food',help:'Something you could eat.',ex:'spaghetti'},
+{id:7,type:'Exclamation',help:'Something you would shout.',ex:'Yikes'},
+{id:8,type:'Plural noun',help:'More than one of a thing.',ex:'umbrellas'},
+{id:9,type:'Animal',help:'Any creature, living or extinct.',ex:'walrus'}];
+const TITLE='The Night the Lighthouse Sneezed';
+const STORY=[
+'Captain {1} had looked after the lighthouse for {2} years, and it had never once sneezed. Then came the night of the {3} fog.',
+'First the stairs started {4}. Then the lamp went out, and something cold landed on the captain’s {5}. It was {6}.',
+'“{7}!” roared the lighthouse, and out of the top window flew hundreds of {8}, followed by one very surprised {9}.',
+'By morning the fog had gone and the ships were safe. {1} went back to bed, and the {9} was put in charge.'];
+const LIST=[['At sea',9],['At the dentist',10],['Moving day',8],['The school play',12],['Lost luggage',9],['The big game',11]];
+const n=BLANKS.length, still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const st={screen:'home',i:0,a:[],busy:false};
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const word=id=>{let w=(st.a[id-1]||'').trim()||BLANKS[id-1].ex;if(id==7)w=w.replace(/[!.]+$/,'')||'Yikes';return id==1||id==7?w[0].toUpperCase()+w.slice(1):w};
+let k=0;const mark=(w,id)=>`<mark style="--k:${k++}">${esc(w)}</mark>`;
+const fill=(p,f=mark)=>p.replace(/\{(\d)\}/g,(_,d)=>f(word(+d),+d));
+const plain=()=>TITLE+'\n\n'+STORY.map(p=>fill(p,w=>w)).join('\n\n');
+const list=(f=x=>x)=>LIST.map(([t,c],i)=>`<li><button data-go="play" data-new><span>${f(t,i)}</span> <small>${c} blanks</small></button></li>`).join('');
+const nextLabel=()=>st.i==n-1?'See the story':'Next';
+const field=(x='')=>`<input id="w" name="w" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="24" aria-describedby="help err" value="${esc(st.a[st.i]||'')}" ${x}>`;
+const help=()=>{const b=BLANKS[st.i];return `<p id="help">${b.help} <span class="ex">Example: ${b.ex}</span></p>`};
+const err='<p id="err" role="alert"></p>';
+const count=()=>`<p class="count">Blank ${st.i+1} of ${n}</p>`;
+const nav=()=>`<div class="nav"><button type="button" data-act="back" class="b2">Back</button><button class="b1">${nextLabel()}</button></div>`;
+const actions='<div class="actions"><button data-act="copy" class="b1">Copy</button><button data-act="share" class="b2">Share</button><button data-go="play" data-new class="b2">Play again</button><button data-go="play" data-new class="b2">Next story</button></div><p id="msg" role="status"></p>';
+
+const D={home:()=>`<main class="hm"><div class="note"><div class="flap"><span class="brand">Wordgoof</span></div><h1 tabindex="-1">Fill in the blanks. Get a ridiculous story.</h1><p class="wk"><b>This week’s story</b><br>At sea, 9 blanks<br>Week of December 28</p><div class="nav"><button data-go="play" data-new class="b1">Start this story</button><button data-go="play" data-new class="b2">Random story</button></div></div><section><h2>All stories</h2><ul>${list()}</ul></section></main>`,
+play:()=>`<main class="pl"><form class="strip"><div class="folds" aria-hidden="true">${BLANKS.slice(0,st.i).map((b,i)=>`<i class="${i==st.i-1?'new':''}" style="--w:${100-(st.i-1-i)*1.1}%"></i>`).join('')}</div><div class="panel">${count()}<label for="w">${BLANKS[st.i].type}</label>${help()}${field()}${err}${nav()}</div><div class="rest" aria-hidden="true" style="height:${(n-1-st.i)*11}px"></div></form></main>`,
+result:()=>`<main class="rs"><article><div class="pan" style="--p:0"><h1 tabindex="-1">${TITLE}</h1></div>${STORY.map((p,i)=>`<div class="pan" style="--p:${i+1}"><p>${fill(p)}</p></div>`).join('')}</article>${actions}</main>`,
+input(){shrink($('#w'))},after(){const w=$('#w');if(w)shrink(w)},
+leave(){$('.panel').classList.add('fold');return 420}};
+const $=s=>document.querySelector(s),app=$('#app');
+function render(focus=true){k=0;document.body.dataset.screen=st.screen;app.innerHTML=D[st.screen]();
+ document.querySelectorAll('.proto a[data-s]').forEach(a=>a.dataset.s==st.screen?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(st.screen!='play')scrollTo(0,0);
+ D.after?.();
+ if(focus){const t=st.screen=='play'?$('#w'):$('h1');t?.focus({preventScroll:true});if(st.screen=='play')t.setSelectionRange(99,99)}}
+function go(s){st.screen=s;if(location.hash!='#'+s)history.pushState(null,'','#'+s);render()}
+addEventListener('popstate',()=>{const s=location.hash.slice(1);st.screen=['play','result'].includes(s)?s:'home';render()});
+const shrink=el=>{el.style.fontSize='';let s=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>el.clientWidth&&s>16)el.style.fontSize=--s+'px'};
+const say=t=>{const m=$('#msg');if(m)m.textContent=t};
+async function copy(){try{await navigator.clipboard.writeText(plain());say('Story copied.')}catch{say('Your browser blocked copying. Select the story text instead.')}}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-go],[data-act]');if(!b)return;
+ if(b.dataset.go){e.preventDefault();if('new' in b.dataset){st.a=[];st.i=0}go(b.dataset.go)}
+ const a=b.dataset.act;
+ if(a=='back'){if(st.busy)return;st.a[st.i]=$('#w').value;if(st.i){st.i--;render()}else go('home')}
+ if(a=='copy')copy();
+ if(a=='share'){if(navigator.share)navigator.share({title:TITLE,text:plain()}).catch(()=>{});else copy()}
+ if(D.acts?.[a])D.acts[a]()});
+document.addEventListener('input',e=>{if(e.target.id=='w'){$('#err').textContent='';e.target.removeAttribute('aria-invalid');D.input?.(e.target.value,e)}});
+document.addEventListener('submit',async e=>{e.preventDefault();if(st.busy)return;const w=$('#w');
+ if(!w.value.trim()){$('#err').textContent='Type a word first.';w.setAttribute('aria-invalid','true');w.focus();return}
+ st.a[st.i]=w.value.trim();st.busy=true;
+ if(D.leave&&!still)await new Promise(r=>setTimeout(r,D.leave()));
+ st.busy=false;if(st.i<n-1){st.i++;render()}else go('result')});
+{const s=location.hash.slice(1);if(['play','result'].includes(s))st.screen=s}
+document.fonts.ready.then(()=>D.after?.());render(false);
+</script>
+</body>
+</html>
