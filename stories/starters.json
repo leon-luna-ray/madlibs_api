@@ -1,0 +1,98 @@
+[
+  {
+    "section": "local",
+    "dateline": "Pebble Creek",
+    "headline": "Runaway {1:noun} stops traffic",
+    "body": "Drivers were stuck for {2:number} hours on Monday after one very {3:adjective} {1:noun} rolled down Main Street and refused to move.\n\n\"I was {4:verb_ing} on my porch when it went past,\" said {5:name}, a retired {6:job}. \"It took my best {7:clothing} with it.\"\n\nPolice tried to tempt it away with {8:food}, but this only made it go faster. It was finally stopped outside the {9:place} by a wall of {10:plural_noun}.\n\nThe mayor has asked everyone to remain calm and behave {11:adverb}. The {1:noun} has been released without charge and is now selling tickets.",
+    "photo": "An empty small town main street with a long line of old cars stuck behind traffic cones and a police officer scratching his head",
+    "caption": "Main Street on Monday, shortly before it got worse."
+  },
+  {
+    "section": "weather",
+    "dateline": "National Weather Desk",
+    "headline": "Heavy {1:plural_noun} expected by noon",
+    "body": "Forecasters are warning of heavy {1:plural_noun} across the region tomorrow, followed by light showers of {2:liquid} in the evening.\n\n\"We have not seen anything this {3:adjective} in {4:number} years,\" said chief forecaster {5:name}, who was wearing three layers of {6:clothing} indoors.\n\nAnyone traveling to the {7:place} should drive {8:adverb} and keep one spare {9:noun} in the car. Schools will stay open, but {10:verb_ing} at recess has been cancelled.\n\nBy sunset, a large cloud shaped like somebody's {11:body_part} will move in from the west. Residents are asked not to wave at it.",
+    "photo": "A television weather forecaster in a thick coat pointing at a blank map while a huge strange cloud looms in the window",
+    "caption": "The cloud in question. Please do not wave."
+  },
+  {
+    "section": "sports",
+    "dateline": "Lower Wobbleton",
+    "headline": "Local team wins cup by {5:verb_ing}",
+    "body": "Fans went wild on Saturday when the Wobbleton Wanderers beat their {1:adjective} rivals by {2:number} points to nothing.\n\nThe hero of the match was team captain {3:name}, who picked up the {4:noun} in the final minute and began {5:verb_ing} toward the goal. The other side could only stand and {6:verb}.\n\n\"I trained for this by eating {7:food} every morning,\" the captain told reporters, holding an ice pack to one {8:body_part}.\n\nThe referee, who is also the team's {9:animal}, said the win was completely fair. The golden cup will be filled with {10:liquid} and paraded {11:adverb} through town.",
+    "photo": "Muddy amateur football players lifting a large trophy in the rain while a small crowd cheers",
+    "caption": "The Wanderers celebrate a win that nobody can explain."
+  },
+  {
+    "section": "food",
+    "dateline": "Downtown",
+    "headline": "New restaurant serves only {1:food}",
+    "body": "Diners lined up around the block on Friday for a taste of the city's strangest new restaurant, where every dish is made from {1:food}.\n\n\"It came to me in a dream,\" said the owner, chef {2:name}. \"I was {3:verb_ing} through a forest of {4:plural_noun}, and I simply knew.\"\n\nOur reviewer ordered the soup, which arrived in one {5:adjective} {6:noun} and tasted faintly of {7:liquid}. Dessert was brought to the table by a trained {8:animal}, who {9:verb_past} twice and then asked for a tip.\n\nThe bill came to {10:number} dollars. We give it four stars and will be telling our {11:body_part} about it for weeks.",
+    "photo": "A proud chef in a tall white hat presenting a covered silver dish in a fancy restaurant",
+    "caption": "The chef, moments before lifting the lid."
+  },
+  {
+    "section": "science",
+    "dateline": "Mission Control",
+    "headline": "Scientists find {2:plural_noun} on the moon",
+    "body": "Astronauts were left {1:adjective} on Tuesday after they discovered thousands of {2:plural_noun} on the far side of the moon.\n\n\"At first we thought it was only {3:food},\" said Commander {4:name} by radio. \"Then one of them started {5:verb_ing}.\"\n\nThe crew collected {6:number} samples and stored them safely inside somebody's {7:clothing}. Early tests show that they are full of {8:liquid} and get upset if you {9:verb} near them.\n\nExperts are arguing {10:adverb} about what to do next. For now, the moon has been closed to visitors, and one astronaut's {11:body_part} has been put in quarantine.",
+    "photo": "An astronaut standing on the moon looking down into a crater with hands on hips",
+    "caption": "An astronaut wonders whom to call."
+  },
+  {
+    "section": "travel",
+    "dateline": "Gate 14",
+    "headline": "Flight delayed by {1:adjective} {2:animal}",
+    "body": "Passengers waited {3:number} hours at the airport on Sunday because one {1:adjective} {2:animal} would not give up its window seat.\n\n\"It had a ticket,\" explained flight attendant {4:name}. \"It also had more {5:plural_noun} than we normally allow.\"\n\nTo pass the time, the crew handed out cups of warm {6:liquid} and taught everyone to {7:verb}. The in-flight movie, a drama about {8:food}, was shown twice.\n\nThe plane finally took off after the pilot {9:verb_past} down the aisle and shouted \"{10:exclamation}!\" It landed {11:adverb} at the wrong {12:place}. The airline has apologized to the {2:animal}.",
+    "photo": "Bored passengers asleep on suitcases in an airport waiting room beside a large airplane window",
+    "caption": "Passengers at Gate 14, some hours in."
+  },
+  {
+    "section": "business",
+    "dateline": "Financial District",
+    "headline": "Company to replace all desks with {3:plural_noun}",
+    "body": "Workers at a large and {1:adjective} office were surprised on Monday when their new boss, {2:name}, replaced every desk with {3:plural_noun}.\n\n\"Studies show that people work {4:adverb} when they are uncomfortable,\" the boss said, while {5:verb_ing} on a conference table.\n\nUnder the new rules, staff must {6:verb} before every meeting and may only drink {7:liquid}. Birthdays will be marked with one slice of {8:food}, shared between {9:number} people.\n\nNot all of the changes are unpopular. \"I like the office {10:animal},\" said one accountant. \"It listens to me.\" Shares in the company {11:verb_past} sharply by the end of the day.",
+    "photo": "Office workers in suits standing in a large empty office with no desks, looking confused",
+    "caption": "Staff on Monday morning, looking for somewhere to put their coffee."
+  },
+  {
+    "section": "local",
+    "dateline": "Maple Street School",
+    "headline": "Substitute teacher teaches class to {4:verb}",
+    "body": "Parents are asking questions after a substitute teacher spent all of Thursday showing the fourth grade how to {4:verb}.\n\nThe teacher, known only as {1:name}, arrived with {2:plural_noun} in both pockets and wrote one {3:adjective} word on the board. \"Nobody could read it,\" said one student. \"We think it was about {5:food}.\"\n\nThings went {6:adverb} until the class {7:animal} got loose and ran up the principal's {8:body_part}. \"{9:exclamation}!\" the principal was heard to say.\n\nThe school has promised to return to normal lessons, but {10:number} children have already asked to become professional {11:plural_noun} when they grow up.",
+    "photo": "A chaotic school classroom with paper flying and one calm teacher at the blackboard",
+    "caption": "The lesson, as seen from the back row."
+  },
+  {
+    "section": "animals",
+    "dateline": "Riverside",
+    "headline": "Dragon needs bath, says {7:job}",
+    "body": "A family in Riverside has been told to wash its pet dragon after neighbors complained about the smell of {1:food}.\n\n\"We tried,\" said the owner, {2:name}. \"We filled the tub with {3:number} gallons of {4:liquid}, but the dragon only wanted to play with its {5:noun}.\"\n\nThe {6:adjective} creature then flew off with the shower curtain and began {8:verb_ing} above the {9:place}. A local {7:job} was called in to help and returned without a single {10:clothing}.\n\nExperts recommend scrubbing each {11:body_part} gently and never making eye contact. The family's bathroom is expected to reopen in the spring.",
+    "photo": "A friendly dragon sitting in a bathtub full of soap bubbles in a small tiled bathroom",
+    "caption": "The dragon, shortly before the bathroom was lost."
+  },
+  {
+    "section": "local",
+    "dateline": "Number 9, Elm Row",
+    "headline": "Ghost found in laundry room, blames {5:plural_noun}",
+    "body": "A family on Elm Row has discovered that the {1:adjective} noise in its laundry room is the ghost of {2:name}, a famous {3:job} from long ago.\n\n\"It kept shouting '{4:exclamation}' every night at midnight,\" said the family's oldest child, who went to investigate armed with one {6:noun}.\n\nThe ghost explained that it cannot rest until somebody finds its missing {5:plural_noun}. A search behind the dryer turned up {7:number} of them, all covered in {8:liquid}.\n\nThe ghost {9:verb_past} with joy and hugged everyone by the {10:body_part}. It still comes back on Thursdays to fold the {11:clothing}.",
+    "photo": "A person under a white bedsheet ghost costume standing beside a washing machine and folded towels in a basement laundry room",
+    "caption": "The ghost has asked not to be named, but was."
+  },
+  {
+    "section": "sports",
+    "dateline": "Croquet Lawn 2",
+    "headline": "Champion banned for hiding {8:animal} in shorts",
+    "body": "Extreme croquet was thrown into crisis on Wednesday when world champion {1:name} was caught with one {8:animal} hidden in both pockets.\n\nThe rules say that players must hit the ball through the hoop while {2:verb_ing}, and must never touch it with their {3:body_part}. They say nothing about animals.\n\n\"I feel {4:adjective},\" the champion told the crowd, before throwing {5:plural_noun} at the judges and leaving {6:adverb} on a bicycle.\n\nThe trophy, which is full of {7:food}, now goes to the runner-up, a quiet {9:job} from out of town. \"{10:exclamation}!\" said the new winner. \"I only came here to {11:verb}.\"",
+    "photo": "A very serious croquet player in white clothes holding a mallet on a lawn while judges in hats look shocked",
+    "caption": "The champion, before the pockets were checked."
+  },
+  {
+    "section": "animals",
+    "dateline": "Port Snowly",
+    "headline": "Penguin hired as {2:job}",
+    "body": "A penguin named {1:name} has started work as the town's newest {2:job}, and customers are calling the results {3:adjective}.\n\nThe bird got the position after it {4:verb_past} during the interview. \"We were too polite to stop it,\" said the manager, who has no other {5:plural_noun} on staff.\n\nThe penguin starts each day with one large bowl of {6:food}, then begins {7:verb_ing} until lunch. Because it has no hands, it answers the phone with its {8:body_part}.\n\nNot everyone is happy. A rival {2:job} complained that the penguin keeps sitting on the {9:plural_noun}. \"{10:exclamation}!\" the penguin replied. It is expected to be promoted by Friday.",
+    "photo": "A penguin sitting at an office desk with a telephone and a stack of papers, looking serious",
+    "caption": "The penguin at work on Tuesday. Nobody has asked it to leave."
+  }
+]
