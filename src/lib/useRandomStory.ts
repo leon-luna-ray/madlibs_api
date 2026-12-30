@@ -14,7 +14,7 @@ export function useRandomStory() {
       const story = await getRandom(exclude);
       if (game.story?.slug === story.slug) game.restart();
       else game.open(story);
-      await router.push(`/story/${story.slug}`);
+      await router.push(`/story/${story.slug}/`);
     } catch {
       randomFailed.value = true;
     }

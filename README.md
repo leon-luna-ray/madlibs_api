@@ -11,6 +11,14 @@ A silly newspaper with words missing. You send in the words without seeing the s
 
 ![The front page, with a headline that has a word missing](./docs/images/weekly-blank.png)
 
+## Screenshots
+
+![A finished story, with the player's words in black boxes](./docs/images/finished-story.png)
+
+| Sending in a word | Back issues | On a phone |
+|---|---|---|
+| ![The newsroom asking for a job, with "plumber" typed in large letters](./docs/images/word.png) | ![A list of headlines with missing words](./docs/images/back-issues.png) | ![The front page on a phone](./docs/images/phone.png) |
+
 ## Features
 
 - **Front page:** this week's story, with a black box where a word is missing from the headline.
@@ -84,4 +92,6 @@ A scheduled job runs every Monday, and again on Tuesday and Wednesday if Monday'
 
 ## Links
 
-- Live site: https://weeklyblank.rayluna.app/
+- Live site: [https://weeklyblank.rayluna.app/](https://weeklyblank.rayluna.app/)
+- App URL: [https://weekly-blank.rayluna.workers.dev/](https://weekly-blank.rayluna.workers.dev/)
+- Repo: [https://github.com/leon-luna-ray/madlibs_api/](https://github.com/leon-luna-ray/madlibs_api/)

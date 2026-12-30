@@ -13,7 +13,7 @@ import { RouterLink } from 'vue-router';
       </RouterLink>
       <p class="text-base font-medium">New story every Monday</p>
       <nav class="no-print ml-auto text-base font-bold" aria-label="Main">
-        <RouterLink to="/back-issues" class="inline-flex min-h-11 items-center">Back issues</RouterLink>
+        <RouterLink to="/back-issues/" class="inline-flex min-h-11 items-center">Back issues</RouterLink>
       </nav>
     </div>
   </header>
