@@ -13,7 +13,7 @@
   }
 
   :focus-visible {
-    @apply outline-[3px] outline-offset-4 outline-red;
+    @apply outline-[3px] outline-offset-4 outline-ink;
   }
 
   button:not(:disabled) {

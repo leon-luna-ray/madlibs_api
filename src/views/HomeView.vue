@@ -33,7 +33,7 @@ const action = computed(() => {
           <RouterLink :to="`/story/${story.slug}`" class="btn">{{ action }}</RouterLink>
           <button type="button" class="link-btn" @click="openRandom(story.slug)">Random story</button>
         </div>
-        <p v-if="randomFailed" role="alert" class="mt-3 text-red">We couldn't find another story. Try again.</p>
+        <p v-if="randomFailed" role="alert" class="mt-3 font-bold">We couldn't find another story. Try again.</p>
       </div>
       <PressPhoto :photo="story.photo" class="lg:col-start-2 lg:row-span-2 lg:row-start-1" />
     </article>

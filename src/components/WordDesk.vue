@@ -36,7 +36,7 @@ watch(() => game.step, show);
       <span aria-live="polite">Word {{ game.step + 1 }} of {{ game.blanks.length }}</span>
     </p>
     <div class="mt-3 h-2 bg-ink/15" aria-hidden="true">
-      <div class="h-full bg-red transition-[width]" :style="{ width: `${(game.step / game.blanks.length) * 100}%` }" />
+      <div class="h-full bg-ink transition-[width]" :style="{ width: `${(game.step / game.blanks.length) * 100}%` }" />
     </div>
 
     <h1 class="mt-8 font-story text-[clamp(2rem,4.4vw,3.25rem)] leading-tight tracking-tight">
@@ -44,7 +44,7 @@ watch(() => game.step, show);
     </h1>
     <p id="word-help" class="mt-2 text-xl">{{ game.current.help }}, such as {{ game.current.example }}.</p>
 
-    <div class="mt-7 flex h-[clamp(9rem,30vw,20rem)] items-center border-4 border-ink bg-white px-4 focus-within:border-red md:px-7">
+    <div class="mt-7 flex h-[clamp(9rem,30vw,20rem)] items-center border-4 border-ink bg-white px-4 focus-within:outline-4 focus-within:outline-offset-4 focus-within:outline-ink md:px-7">
       <input
         id="word"
         ref="input"
@@ -61,12 +61,12 @@ watch(() => game.step, show);
         @input="missing = false"
       />
     </div>
-    <p id="word-error" role="alert" class="mt-3 min-h-7 font-bold text-red">
+    <p id="word-error" role="alert" class="mt-3 min-h-7 font-bold">
       <template v-if="missing">Type a word first. Anything will do.</template>
     </p>
 
     <div class="mt-3 flex flex-row-reverse items-center justify-between gap-6 md:justify-start">
-      <button type="submit" class="btn btn-red">
+      <button type="submit" class="btn">
         {{ game.step === game.blanks.length - 1 ? 'Print the story' : 'Next word' }}
       </button>
       <button v-if="game.step > 0" type="button" class="link-btn" @click="game.back()">Back</button>

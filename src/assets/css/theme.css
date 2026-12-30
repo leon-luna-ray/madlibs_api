@@ -3,11 +3,10 @@
   --font-body: 'Archivo Variable', system-ui, sans-serif;
   --font-story: 'Newsreader Variable', Georgia, serif;
 
-  --color-paper: #ececE8;
+  --color-paper: #d9dbdd;
   --color-ink: #111111;
-  --color-muted: #55554f;
-  --color-photo: #d3d5d2;
-  --color-red: #c8102e;
+  --color-muted: #484b4f;
+  --color-photo: #c3c6c9;
 
   --animate-press: press 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
 

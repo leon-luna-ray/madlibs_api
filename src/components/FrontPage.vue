@@ -38,7 +38,7 @@ const print = () => window.print();
         class="headline text-[clamp(2.75rem,8.4vw,7rem)] outline-none"
       >
         <template v-for="(segment, index) in game.headline" :key="index">
-          <span v-if="segment.blankId" class="text-red">{{ segment.text }}</span>
+          <span v-if="segment.blankId" class="headline-word">{{ segment.text }}</span>
           <template v-else>{{ segment.text }}</template>
         </template>
       </h1>

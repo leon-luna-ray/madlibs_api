@@ -7,7 +7,7 @@ import { RouterLink } from 'vue-router';
     <div class="flex flex-wrap items-center gap-x-6 gap-y-3 border-b-4 border-ink pb-4">
       <RouterLink
         to="/"
-        class="bg-red px-4 pt-2.5 pb-3 font-headline text-[1.75rem] leading-none text-white uppercase no-underline md:text-[2.75rem]"
+        class="bg-ink px-4 pt-2.5 pb-3 font-headline text-[1.75rem] leading-none text-white uppercase no-underline md:text-[2.75rem]"
       >
         The Weekly Blank
       </RouterLink>
