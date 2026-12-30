@@ -8,11 +8,7 @@
   }
 
   .btn {
-    @apply inline-flex min-h-14 items-center justify-center bg-ink px-7 font-bold text-white no-underline transition-colors hover:bg-red;
-  }
-
-  .btn-red {
-    @apply bg-red hover:bg-ink;
+    @apply inline-flex min-h-14 items-center justify-center bg-ink px-7 font-bold text-white no-underline transition-colors hover:bg-muted;
   }
 
   .link-btn {
@@ -24,7 +20,15 @@
   }
 
   .word {
-    @apply font-semibold text-red underline decoration-2 underline-offset-4;
+    @apply box-decoration-clone bg-ink px-[0.28em] pb-[0.04em] font-semibold text-white;
+    print-color-adjust: exact;
+  }
+
+  /* Anton's line box is much taller than its capitals, so the bar is drawn to fit the letters. */
+  .headline-word {
+    @apply box-decoration-clone px-[0.12em] text-white;
+    background: linear-gradient(transparent 0.2em, var(--color-ink) 0.2em 1.28em, transparent 1.28em);
+    print-color-adjust: exact;
   }
 
   .press-photo {
