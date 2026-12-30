@@ -114,7 +114,9 @@ export function fillStory(parts: Part[], answers: Answers): Segment[] {
       before += text;
       return { text };
     }
-    const answer = answerTo(part);
+    const next = parts[index + 1];
+    const typed = answerTo(part);
+    const answer = typeof next === 'string' && /^[.!?]/.test(next) ? typed.replace(/[.!?]+$/, '') || typed : typed;
     const startsSentence = /(^|[.!?]["”']?\s+|\n)["“']?$/.test(before);
     const text = startsSentence ? answer.charAt(0).toUpperCase() + answer.slice(1) : answer;
     before += text;

@@ -30,7 +30,7 @@ const action = computed(() => {
           print whatever you write.
         </p>
         <div class="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
-          <RouterLink :to="`/story/${story.slug}`" class="btn">{{ action }}</RouterLink>
+          <RouterLink :to="`/story/${story.slug}/`" class="btn">{{ action }}</RouterLink>
           <button type="button" class="link-btn" @click="openRandom(story.slug)">Random story</button>
         </div>
         <p v-if="randomFailed" role="alert" class="mt-3 font-bold">We couldn't find another story. Try again.</p>

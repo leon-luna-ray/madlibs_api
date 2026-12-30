@@ -23,6 +23,13 @@ describe('stories', () => {
     expect(storyText(parseBody('"{1:exclamation}!" they said.'), { 1: 'yikes' })).toBe('"Yikes!" they said.');
   });
 
+  it('drops typed punctuation when the story has its own', () => {
+    const shout = parseBody('"{1:exclamation}!" they said.');
+    expect(storyText(shout, { 1: 'Halt!' })).toBe('"Halt!" they said.');
+    expect(storyText(shout, { 1: '!!!' })).toBe('"!!!!" they said.');
+    expect(storyText(parseBody('They shouted {1:exclamation} twice.'), { 1: 'Halt!' })).toBe('They shouted Halt! twice.');
+  });
+
   it.each([
     ['walrus', 'A walrus'],
     ['otter', 'An otter'],

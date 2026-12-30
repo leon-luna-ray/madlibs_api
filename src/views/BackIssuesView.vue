@@ -29,7 +29,7 @@ const pieces = (title: string) => title.split('____');
       <ul class="mt-6">
         <li v-for="story in stories" :key="story.slug" class="border-t border-ink/40 last:border-b">
           <RouterLink
-            :to="`/story/${story.slug}`"
+            :to="`/story/${story.slug}/`"
             class="grid items-baseline gap-x-6 gap-y-1 py-5 no-underline hover:bg-white/50 sm:grid-cols-[7rem_1fr_auto]"
           >
             <span class="text-base font-bold capitalize">{{ story.section }}</span>
