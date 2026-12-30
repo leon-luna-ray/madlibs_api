@@ -41,6 +41,13 @@ export const useGameStore = defineStore('game', () => {
     restart();
   }
 
+  /** Shows a finished story again with the words it was saved with. */
+  function reopen(finished: Story, words: Answers) {
+    story.value = finished;
+    answers.value = { ...words };
+    step.value = finished.blanks.length;
+  }
+
   function restart() {
     answers.value = {};
     step.value = 0;
@@ -68,5 +75,5 @@ export const useGameStore = defineStore('game', () => {
     }
   });
 
-  return { story, answers, step, blanks, current, isFinished, headline, body, text, open, restart, answer, back };
+  return { story, answers, step, blanks, current, isFinished, headline, body, text, open, reopen, restart, answer, back };
 });
