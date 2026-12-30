@@ -13,12 +13,11 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
   },
-  // Replace database_id with the one from: wrangler d1 create weekly-blank
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "weekly-blank",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "e0c7d0db-e0ea-4e22-8571-8224f5a9045f",
       "migrations_dir": "migrations"
     }
   ],
