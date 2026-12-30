@@ -24,6 +24,7 @@ A silly newspaper with words missing. You send in the words without seeing the s
 - **Front page:** this week's story, with a black box where a word is missing from the headline.
 - **One word at a time:** each kind of word comes with help and an example. Your words stay in your browser, and a refresh doesn't lose them.
 - **Your story:** share it, copy it, print it or start again with new words.
+- **Saved stories:** keep the ones you like in your browser, and read them again later.
 - **Back issues:** every story so far.
 - **API:** the stories as JSON, for your own version of the game.
 

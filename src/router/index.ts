@@ -25,6 +25,11 @@ const router = createRouter({
       },
     },
     {
+      path: '/saved',
+      component: () => import('../views/SavedView.vue'),
+      meta: { title: 'Saved stories', description: 'The stories you saved in this browser.', noindex: true },
+    },
+    {
       path: '/developers',
       component: () => import('../views/DevelopersView.vue'),
       meta: {

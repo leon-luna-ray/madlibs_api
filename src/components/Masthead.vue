@@ -11,9 +11,10 @@ import { RouterLink } from 'vue-router';
       >
         The Weekly Blank
       </RouterLink>
-      <p class="text-base font-medium">New story every Monday</p>
-      <nav class="no-print ml-auto text-base font-bold" aria-label="Main">
+      <p class="text-base font-medium max-sm:hidden">New story every Monday</p>
+      <nav class="no-print flex gap-6 text-base font-bold sm:ml-auto" aria-label="Main">
         <RouterLink to="/back-issues/" class="inline-flex min-h-11 items-center">Back issues</RouterLink>
+        <RouterLink to="/saved/" class="inline-flex min-h-11 items-center">Saved stories</RouterLink>
       </nav>
     </div>
   </header>

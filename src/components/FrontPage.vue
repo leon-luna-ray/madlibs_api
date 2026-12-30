@@ -1,14 +1,29 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
+import { RouterLink } from 'vue-router';
 import PressPhoto from '@/components/PressPhoto.vue';
 import { useRandomStory } from '@/lib/useRandomStory';
 import { useGameStore } from '@/stores/game';
+import { useSavedStore } from '@/stores/saved';
 
 const game = useGameStore();
 const { openRandom, randomFailed } = useRandomStory();
+const saved = useSavedStore();
 const notice = ref('');
+const justSaved = ref(false);
+const savedCopy = computed(() => game.story && saved.find(game.story, game.answers));
+
+function toggleSaved() {
+  if (!game.story) return;
+  const copy = savedCopy.value;
+  const done = copy ? saved.remove(copy.id) : saved.save(game.story, game.answers);
+  justSaved.value = done && !copy;
+  if (!done) notice.value = "Your browser wouldn't let us change your saved stories.";
+  else notice.value = copy ? 'Removed from your saved stories.' : 'Saved in this browser.';
+}
 
 async function copy() {
+  justSaved.value = false;
   try {
     await navigator.clipboard.writeText(game.text);
     notice.value = 'Copied. Paste it anywhere.';
@@ -59,6 +74,7 @@ const print = () => window.print();
 
     <div class="no-print mt-8 flex flex-wrap items-center gap-x-7 gap-y-3 border-t-2 border-ink pt-6">
       <button type="button" class="btn" @click="share">Share the front page</button>
+      <button type="button" class="link-btn" @click="toggleSaved">{{ savedCopy ? 'Remove from saved' : 'Save' }}</button>
       <button type="button" class="link-btn" @click="copy">Copy</button>
       <button type="button" class="link-btn" @click="print">Print</button>
       <button type="button" class="link-btn" @click="game.restart()">Use new words</button>
@@ -66,6 +82,7 @@ const print = () => window.print();
     </div>
     <p role="status" class="no-print mt-3 min-h-7">
       {{ randomFailed ? "We couldn't find another story. Try again." : notice }}
+      <RouterLink v-if="justSaved && !randomFailed" to="/saved/" class="ml-2 font-bold">See your saved stories</RouterLink>
     </p>
   </article>
 </template>
