@@ -71,9 +71,44 @@ pnpm dev
 
 It only reads stories and allows 60 requests a minute. `/developers` on the site shows what a story looks like.
 
-## How a story gets printed
+## Workers AI
 
-A scheduled job runs every Monday, and again on Tuesday and Wednesday if Monday's failed. The AI writes a news report, which must pass a set of checks and a second AI review before it's saved with its photo. If nothing passes, the last story stays on the front page.
+AI runs only in the weekly job, on [Workers AI](https://developers.cloudflare.com/workers-ai/). The site and the API read saved stories, so playing the game never calls a model, and players' words are never sent to one.
+
+| Job | Model |
+|---|---|
+| Writes and reviews the story | `@cf/openai/gpt-oss-120b` |
+| Takes the photo | `@cf/black-forest-labs/flux-1-schnell` |
+
+The Worker calls both through its `AI` binding, so there's no API key to set up.
+
+### How a story gets printed
+
+1. **Start:** a cron trigger runs the Worker at 14:00 UTC on Monday, Tuesday and Wednesday. If D1 already has this week's story, the job stops there, so the later days only matter when Monday's failed.
+2. **Write:** the model gets a section and topic from a list of 16 that rotates weekly, plus the last 40 headlines so it picks a new idea. It answers in JSON with a headline, place, story, photo description and caption.
+3. **Check:** code checks the format, length, number of blanks, repeated headlines and blocked words.
+4. **Review:** a second call to the same model checks that the story is original, suitable for children, reads like news, has correct grammar and names no real people or brands.
+5. **Photograph:** the image model draws the photo description as a 1950s press photo, and the Worker saves the JPEG in R2.
+6. **Publish:** the story is saved in D1 and becomes the front page.
+
+### When something goes wrong
+
+- If a story fails a check or the review, the model writes a new one, with up to four attempts per run. The reason goes into the next prompt.
+- A model that doesn't answer is given up on after 90 seconds for text or 60 for a photo.
+- If only the photo fails, the story is published without one.
+- If no story passes, the last one stays on the front page, and the run shows as failed in Cloudflare.
+
+### Where the code is
+
+| File | What it does |
+|---|---|
+| `worker/index.ts` | Starts the weekly job |
+| `worker/generate.ts` | The topics, prompts, review and retries |
+| `worker/checks.ts` | The checks made in code |
+| `worker/ai.ts` | Calls the text model and reads its answer |
+| `worker/photo.ts` | Makes, saves and serves photos |
+
+To try the prompts without publishing, run `pnpm sample 3`. Add a model name to compare another one: `pnpm sample 3 <model>`. These runs use your Cloudflare account's Workers AI allowance.
 
 ## Project structure
 
